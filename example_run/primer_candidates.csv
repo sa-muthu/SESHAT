@@ -1,0 +1,5 @@
+rank,pair_id,gene_region,forward_seq,reverse_seq,forward_len,reverse_len,amplicon_size,f_tm_sl98,r_tm_sl98,f_tm_primer3,r_tm_primer3,f_gc_pct,r_gc_pct,f_degenerate,r_degenerate,f_hairpin_dg,r_hairpin_dg,f_homodimer_dg,r_homodimer_dg,heterodimer_dg,f_gc_clamp,r_gc_clamp,taxa_coverage_pct,taxa_hits,amplicon_entropy,discrimination_score,composite_score,f_col_start,f_col_end,r_col_start,r_col_end
+1,PP_12S_rRNA_0001,12S_rRNA,GATTAGATACCCCACTATGC,GTAGTWCTCTGGCGAATA,20,18,75,63.87,61.86,52.32,50.33,45.0,44.4,0,1,0.0,0.0,-1.71,-3.29,-1.63,2,1,89.7,35,0.401,0.211,85.01,2099,2118,2156,2173
+2,PP_16S_rRNA_0003,16S_rRNA,YTGTTAAYCCRACACAGG,GTTTGCCGAGTTCCTTTT,18,18,67,63.88,65.01,52.31,53.45,38.9,44.4,3,0,0.0,0.0,-0.74,-2.75,-1.62,3,1,94.9,37,0.31,0.348,81.68,3537,3554,3586,3603
+3,PP_ND1_0004,ND1,GAAGGAGARTCMGARCTAGT,TCTGCTATRAARAAKAGGGC,20,20,77,66.3,65.27,54.65,53.63,40.0,35.0,3,3,0.0,0.0,-1.25,-2.39,-2.14,2,4,87.2,34,0.378,0.16,73.52,5077,5096,5134,5153
+4,PP_CYTB_0002,CYTB,GGAGACCCAGAYAACTAYA,ACBCCTCCTAGTTTRTTRGG,19,20,122,64.26,67.23,52.46,55.4,42.1,40.0,2,3,0.0,0.0,-1.85,-2.24,-3.77,1,2,89.7,35,0.39,0.174,73.26,16756,16774,16858,16877

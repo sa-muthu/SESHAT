@@ -1,0 +1,13 @@
+biopython>=1.79
+numpy>=1.23
+matplotlib>=3.6
+
+# Optional — enables Primer3 thermodynamic model and secondary-structure checks.
+# If absent, the pipeline falls back gracefully to the built-in SantaLucia (1998)
+# nearest-neighbour implementation. Install when you want dual-model Tm validation.
+# primer3-py>=0.6.1
+
+# MAFFT must be installed separately via conda or the system package manager:
+#   conda install -c bioconda mafft
+#   brew install mafft               (macOS)
+#   sudo apt install mafft           (Debian/Ubuntu)

@@ -1,0 +1,275 @@
+AMPLICON REPORT: PP_CYTB_0002 (Rank 4)
+Gene Region   : CYTB
+Forward Primer: GGAGACCCAGAYAACTAYA (Col 16756 to 16774)
+Reverse Primer: ACBCCTCCTAGTTTRTTRGG (Col 16858 to 16877)
+Target Size   : 122 bp
+
+
+AMPLICON REGION
+Length (gapped) : 122 columns
+Consensus Seq   : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTCAACACACCCCCTCACATCAAACCCGAATGATACTTCCTATTTGCATACGCAATCCTACGATCAATCCCCAACAAACTAGGAGGAG
+
+
+VARIABLE SITES (50/122 columns)
+50 columns contain at least one mutation across the dataset.
+
+
+PER-SPECIES BREAKDOWN
+> NC_005971.1 | Bos_indicus | 1.0
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 25: G (ref A), pos 28: C (ref A), pos 31: T (ref C), pos 46: T (ref C), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCGGCCAATCCACTCAACACACCTCCTCACATCAAACCCGAATGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> AY126697.1 | Bos_indicus | 1.3
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 25: G (ref A), pos 28: C (ref A), pos 31: T (ref C), pos 46: T (ref C), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCGGCCAATCCACTCAACACACCTCCTCACATCAAACCCGAATGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> NC_006853.1 | Bos_taurus | 2.0
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 28: C (ref A), pos 31: T (ref C), pos 64: G (ref A), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCAGCCAATCCACTCAACACACCCCCTCACATCAAACCCGAGTGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> V00654.1 | Bos_taurus | 2.1
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 28: C (ref A), pos 31: T (ref C), pos 64: G (ref A), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCAGCCAATCCACTCAACACACCCCCTCACATCAAACCCGAGTGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> NC_013996.1 | Bos_primigenius | 18.0
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 28: C (ref A), pos 31: T (ref C), pos 64: G (ref A), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCAGCCAATCCACTCAACACACCCCCTCACATCAAACCCGAGTGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> GU985279.1 | Bos_primigenius | 18.1
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 28: C (ref A), pos 31: T (ref C), pos 64: G (ref A), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCAGCCAATCCACTCAACACACCCCCTCACATCAAACCCGAGTGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> AF492350.1 | Bos_indicus | 1.1
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 25: G (ref A), pos 28: C (ref A), pos 31: T (ref C), pos 46: T (ref C), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCGGCCAATCCACTCAACACACCTCCTCACATCAAACCCGAATGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> NC_024818.1 | Bos_gaurus | 14.0
+  Length : 122 bp
+  SNPs   : pos 10: C (ref A), pos 13: T (ref C), pos 19: T (ref C), pos 31: T (ref C), pos 58: G (ref A), pos 74: T (ref C), pos 85: T (ref C), pos 91: T (ref C), pos 92: T (ref C), pos 121: G (ref A)
+  Seq    : CGGAGACCCCGATAACTATACCCCAGCAAATCCACTCAACACACCCCCTCACATCAAGCCCGAATGATACTTCTTATTTG
+           CATATGCAATTTTACGATCAATCCCCAACAAACTAGGAGGGG
+
+> JN632604.1 | Bos_gaurus | 14.1
+  Length : 122 bp
+  SNPs   : pos 10: C (ref A), pos 13: T (ref C), pos 19: T (ref C), pos 31: T (ref C), pos 58: G (ref A), pos 74: T (ref C), pos 85: T (ref C), pos 91: T (ref C), pos 92: T (ref C), pos 121: G (ref A)
+  Seq    : CGGAGACCCCGATAACTATACCCCAGCAAATCCACTCAACACACCCCCTCACATCAAGCCCGAATGATACTTCTTATTTG
+           CATATGCAATTTTACGATCAATCCCCAACAAACTAGGAGGGG
+
+> NC_049568.1 | Bubalus_bubalis | 3.0
+  Length : 122 bp
+  SNPs   : pos 46: T (ref C), pos 49: C (ref T), pos 61: T (ref C), pos 67: G (ref A), pos 79: C (ref T), pos 92: T (ref C), pos 103: T (ref C), pos 106: T (ref C), pos 121: G (ref A)
+  Seq    : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTCAACACACCTCCCCACATCAAACCTGAATGGTACTTCCTATTCG
+           CATACGCAATCTTACGATCAATTCCTAACAAACTAGGAGGGG
+
+> LC742379.1 | Bubalus_bubalis | 3.1
+  Length : 122 bp
+  SNPs   : pos 4: G (ref A), pos 46: T (ref C), pos 49: C (ref T), pos 58: G (ref A), pos 61: T (ref C), pos 67: G (ref A), pos 76: R (ref A), pos 79: C (ref T), pos 92: Y (ref C), pos 103: T (ref C), pos 106: T (ref C), pos 121: G (ref A)
+  Seq    : CGGGGACCCAGACAACTACACCCCAGCAAACCCACTCAACACACCTCCCCACATCAAGCCTGAATGGTACTTCCTRTTCG
+           CATACGCAATCYTACGATCAATTCCTAACAAACTAGGAGGGG
+
+> OR766457.1 | Bubalus_bubalis | 3.2
+  Length : 122 bp
+  SNPs   : pos 4: G (ref A), pos 46: T (ref C), pos 49: C (ref T), pos 58: G (ref A), pos 61: T (ref C), pos 67: G (ref A), pos 79: C (ref T), pos 92: T (ref C), pos 103: T (ref C), pos 106: T (ref C), pos 121: G (ref A)
+  Seq    : CGGGGACCCAGACAACTACACCCCAGCAAACCCACTCAACACACCTCCCCACATCAAGCCTGAATGGTACTTCCTATTCG
+           CATACGCAATCTTACGATCAATTCCTAACAAACTAGGAGGGG
+
+> NC_020614.1 | Boselaphus_tragocamelus | 6.0
+  Length : 122 bp
+  SNPs   : pos 37: T (ref C), pos 39: G (ref A), pos 40: T (ref C), pos 46: T (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 58: G (ref A), pos 67: G (ref A), pos 70: T (ref C), pos 76: G (ref A), pos 79: C (ref T), pos 91: T (ref C)
+  Seq    : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTTAGTACACCTCCCCATATTAAGCCCGAATGGTATTTCCTGTTCG
+           CATACGCAATTCTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> EF536350.1 | Boselaphus_tragocamelus | 6.1
+  Length : 122 bp
+  SNPs   : pos 37: T (ref C), pos 39: G (ref A), pos 40: T (ref C), pos 46: T (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 58: G (ref A), pos 67: G (ref A), pos 70: T (ref C), pos 76: G (ref A), pos 79: C (ref T), pos 91: T (ref C)
+  Seq    : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTTAGTACACCTCCCCATATTAAGCCCGAATGGTATTTCCTGTTCG
+           CATACGCAATTCTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> NC_001941.1 | Ovis_aries | 4.0
+  Length : 122 bp
+  SNPs   : pos 37: T (ref C), pos 43: T (ref A), pos 61: T (ref C), pos 82: G (ref A), pos 92: T (ref C), pos 106: T (ref C), pos 109: T (ref C)
+  Seq    : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTTAACACTCCCCCTCACATCAAACCTGAATGATACTTCCTATTTG
+           CGTACGCAATCTTACGATCAATCCCTAATAAACTAGGAGGAG
+
+> AF010406.1 | Ovis_aries | 4.1
+  Length : 122 bp
+  SNPs   : pos 37: T (ref C), pos 43: T (ref A), pos 61: T (ref C), pos 82: G (ref A), pos 92: T (ref C), pos 106: T (ref C), pos 109: T (ref C)
+  Seq    : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTTAACACTCCCCCTCACATCAAACCTGAATGATACTTCCTATTTG
+           CGTACGCAATCTTACGATCAATCCCTAATAAACTAGGAGGAG
+
+> LC880089.1 | Ovis_aries | 4.2
+  Length : 122 bp
+  SNPs   : pos 37: T (ref C), pos 43: T (ref A), pos 61: T (ref C), pos 82: G (ref A), pos 92: T (ref C), pos 106: T (ref C), pos 109: T (ref C)
+  Seq    : CGGAGACCCAGACAACTACACCCCAGCAAACCCACTTAACACTCCCCCTCACATCAAACCTGAATGATACTTCCTATTTG
+           CGTACGCAATCTTACGATCAATCCCTAATAAACTAGGAGGAG
+
+> NC_005044.2 | Capra_hircus | 5.0
+  Length : 122 bp
+  SNPs   : pos 19: T (ref C), pos 21: T (ref C), pos 31: T (ref C), pos 40: T (ref C), pos 55: T (ref C), pos 61: T (ref C), pos 64: G (ref A), pos 67: G (ref A), pos 70: T (ref C), pos 103: T (ref C)
+  Seq    : CGGAGACCCAGACAACTATATCCCAGCAAATCCACTCAATACACCCCCTCACATTAAACCTGAGTGGTATTTCCTATTTG
+           CATACGCAATCCTACGATCAATTCCCAACAAACTAGGAGGAG
+
+> KM093871.1 | Capra_hircus | 5.1
+  Length : 122 bp
+  SNPs   : pos 19: T (ref C), pos 21: T (ref C), pos 31: T (ref C), pos 40: T (ref C), pos 55: T (ref C), pos 61: T (ref C), pos 64: G (ref A), pos 67: G (ref A), pos 70: T (ref C)
+  Seq    : CGGAGACCCAGACAACTATATCCCAGCAAATCCACTCAATACACCCCCTCACATTAAACCTGAGTGGTATTTCCTATTTG
+           CATACGCAATCCTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> KM670319.1 | Capra_hircus | 5.2
+  Length : 122 bp
+  SNPs   : pos 19: T (ref C), pos 21: T (ref C), pos 31: T (ref C), pos 40: T (ref C), pos 55: T (ref C), pos 61: T (ref C), pos 64: G (ref A), pos 67: G (ref A), pos 70: T (ref C)
+  Seq    : CGGAGACCCAGACAACTATATCCCAGCAAATCCACTCAATACACCCCCTCACATTAAACCTGAGTGGTATTTCCTATTTG
+           CATACGCAATCCTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> NC_012098.1 | Antilope_cervicapra | 7.0
+  Length : 122 bp
+  SNPs   : pos 1: T (ref C), pos 19: T (ref C), pos 22: A (ref C), pos 37: T (ref C), pos 40: T (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 58: G (ref A), pos 94: C (ref A), pos 103: T (ref C), pos 106: T (ref C)
+  Seq    : TGGAGACCCAGACAACTATACACCAGCAAACCCACTTAATACACCCCCACATATCAAGCCCGAATGATACTTCCTATTTG
+           CATACGCAATCCTCCGATCAATTCCTAACAAACTAGGAGGAG
+
+> JN632598.1 | Antilope_cervicapra | 7.1
+  Length : 122 bp
+  SNPs   : pos 1: T (ref C), pos 19: T (ref C), pos 22: A (ref C), pos 37: T (ref C), pos 40: T (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 58: G (ref A), pos 94: C (ref A), pos 103: T (ref C), pos 106: T (ref C)
+  Seq    : TGGAGACCCAGACAACTATACACCAGCAAACCCACTTAATACACCCCCACATATCAAGCCCGAATGATACTTCCTATTTG
+           CATACGCAATCCTCCGATCAATTCCTAACAAACTAGGAGGAG
+
+> NC_020680.1 | Axis_axis | 10.0
+  Length : 122 bp
+  SNPs   : pos 1: T (ref C), pos 19: T (ref C), pos 40: T (ref C), pos 46: T (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 67: G (ref A), pos 70: T (ref C), pos 103: T (ref C), pos 109: T (ref C)
+  Seq    : TGGAGACCCAGACAACTATACCCCAGCAAACCCACTCAATACACCTCCCCATATTAAACCCGAATGGTATTTCCTATTTG
+           CATACGCAATCCTACGATCAATTCCCAATAAACTAGGAGGAG
+
+> JN632599.1 | Axis_axis | 10.1
+  Length : 122 bp
+  SNPs   : pos 1: T (ref C), pos 19: T (ref C), pos 40: T (ref C), pos 46: T (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 67: G (ref A), pos 70: T (ref C), pos 103: T (ref C), pos 109: T (ref C)
+  Seq    : TGGAGACCCAGACAACTATACCCCAGCAAACCCACTCAATACACCTCCCCATATTAAACCCGAATGGTATTTCCTATTTG
+           CATACGCAATCCTACGATCAATTCCCAATAAACTAGGAGGAG
+
+> NC_031835.1 | Rusa_unicolor | 11.0
+  Length : 122 bp
+  SNPs   : pos 1: T (ref C), pos 31: T (ref C), pos 52: T (ref C), pos 61: T (ref C), pos 70: T (ref C), pos 79: C (ref T), pos 103: T (ref C)
+  Seq    : TGGAGACCCAGACAACTACACCCCAGCAAATCCACTCAACACACCCCCTCATATCAAACCTGAATGATATTTCCTATTCG
+           CATACGCAATCCTACGATCAATTCCCAACAAACTAGGAGGAG
+
+> EF035448.1 | Rusa_unicolor_swinhoei | 11.1
+  Length : 122 bp
+  SNPs   : pos 1: T (ref C), pos 31: T (ref C), pos 52: T (ref C), pos 61: T (ref C), pos 67: G (ref A), pos 70: T (ref C), pos 79: C (ref T), pos 103: T (ref C)
+  Seq    : TGGAGACCCAGACAACTACACCCCAGCAAATCCACTCAACACACCCCCTCATATCAAACCTGAATGGTATTTCCTATTCG
+           CATACGCAATCCTACGATCAATTCCCAACAAACTAGGAGGAG
+
+> OR639848.1 | Bos_indicus | 1.2
+  Length : 122 bp
+  SNPs   : pos 13: T (ref C), pos 25: G (ref A), pos 28: C (ref A), pos 31: T (ref C), pos 46: T (ref C), pos 74: T (ref C), pos 92: T (ref C)
+  Seq    : CGGAGACCCAGATAACTACACCCCGGCCAATCCACTCAACACACCTCCTCACATCAAACCCGAATGATACTTCTTATTTG
+           CATACGCAATCTTACGATCAATCCCCAACAAACTAGGAGGAG
+
+> NC_091244.1 | Equus_caballus | 9.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 28: T (ref A), pos 34: T (ref A), pos 39: G (ref A), pos 43: T (ref A), pos 52: T (ref C), pos 55: T (ref C), pos 61: G (ref C), pos 67: G (ref A), pos 76: G (ref A), pos 82: C (ref A), pos 88: C (ref A), pos 97: C (ref A), pos 100: C (ref A), pos 103: T (ref C), pos 118: C (ref A), pos 121: C (ref A)
+  Seq    : AGGAGACCCAGACAACTACACCCCAGCTAACCCTCTCAGCACTCCCCCTCATATTAAACCGGAATGGTACTTCCTGTTTG
+           CCTACGCCATCCTACGCTCCATTCCCAACAAACTAGGCGGCG
+
+> AP013101.1 | Equus_caballus | 9.1
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 28: T (ref A), pos 34: T (ref A), pos 39: G (ref A), pos 43: T (ref A), pos 52: T (ref C), pos 55: T (ref C), pos 61: A (ref C), pos 67: G (ref A), pos 76: G (ref A), pos 82: C (ref A), pos 88: C (ref A), pos 97: C (ref A), pos 100: C (ref A), pos 103: T (ref C), pos 118: C (ref A), pos 121: C (ref A)
+  Seq    : AGGAGACCCAGACAACTACACCCCAGCTAACCCTCTCAGCACTCCCCCTCATATTAAACCAGAATGGTACTTCCTGTTTG
+           CCTACGCCATCCTACGCTCCATTCCCAACAAACTAGGCGGCG
+
+> AB859014.1 | Equus_caballus | 9.2
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 28: T (ref A), pos 34: T (ref A), pos 39: G (ref A), pos 43: T (ref A), pos 52: T (ref C), pos 55: T (ref C), pos 61: A (ref C), pos 67: G (ref A), pos 76: G (ref A), pos 82: C (ref A), pos 88: C (ref A), pos 97: C (ref A), pos 100: C (ref A), pos 103: T (ref C), pos 118: C (ref A), pos 121: C (ref A)
+  Seq    : AGGAGACCCAGACAACTACACCCCAGCTAACCCTCTCAGCACTCCCCCTCATATTAAACCAGAATGGTACTTCCTGTTTG
+           CCTACGCCATCCTACGCTCCATTCCCAACAAACTAGGCGGCG
+
+> NC_000845.1 | Sus_scrofa | 8.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 37: A (ref C), pos 43: C (ref A), pos 46: A (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 61: A (ref C), pos 70: T (ref C), pos 74: T (ref C), pos 79: C (ref T), pos 82: C (ref A), pos 88: T (ref A), pos 91: T (ref C), pos 97: T (ref A), pos 103: T (ref C), pos 106: T (ref C), pos 109: T (ref C), pos 118: T (ref A)
+  Seq    : AGGAGACCCAGACAACTACACCCCAGCAAACCCACTAAACACCCCACCCCATATTAAACCAGAATGATATTTCTTATTCG
+           CCTACGCTATTCTACGTTCAATTCCTAATAAACTAGGTGGAG
+
+> AF034253.1 | Sus_scrofa | 8.1
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 37: A (ref C), pos 43: C (ref A), pos 46: A (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 61: A (ref C), pos 70: T (ref C), pos 74: T (ref C), pos 79: C (ref T), pos 82: C (ref A), pos 88: T (ref A), pos 91: T (ref C), pos 97: T (ref A), pos 103: T (ref C), pos 106: T (ref C), pos 109: T (ref C), pos 118: T (ref A)
+  Seq    : AGGAGACCCAGACAACTACACCCCAGCAAACCCACTAAACACCCCACCCCATATTAAACCAGAATGATATTTCTTATTCG
+           CCTACGCTATTCTACGTTCAATTCCTAATAAACTAGGTGGAG
+
+> NC_002008.4 | Canis_lupus_familiaris | 13.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 13: T (ref C), pos 25: T (ref A), pos 34: C (ref A), pos 37: A (ref C), pos 43: C (ref A), pos 46: T (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 61: T (ref C), pos 64: G (ref A), pos 70: T (ref C), pos 73: T (ref C), pos 79: C (ref T), pos 82: C (ref A), pos 85: T (ref C), pos 88: T (ref A), pos 100: C (ref A), pos 103: T (ref C), pos 106: T (ref C), pos 109: T (ref C), pos 113: T (ref C), pos 121: T (ref A)
+  Seq    : AGGAGACCCAGATAACTACACCCCTGCAAACCCCCTAAACACCCCTCCACATATTAAACCTGAGTGATATTTTCTATTCG
+           CCTATGCTATCCTACGATCCATTCCTAATAAATTAGGAGGTG
+
+> OP828680.1 | Canis_lupus_familiaris | 13.1
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 13: T (ref C), pos 25: T (ref A), pos 34: C (ref A), pos 37: A (ref C), pos 43: C (ref A), pos 46: T (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 61: T (ref C), pos 64: G (ref A), pos 70: T (ref C), pos 73: T (ref C), pos 79: C (ref T), pos 82: C (ref A), pos 85: T (ref C), pos 88: T (ref A), pos 100: C (ref A), pos 103: T (ref C), pos 106: T (ref C), pos 109: T (ref C), pos 113: T (ref C), pos 121: T (ref A)
+  Seq    : AGGAGACCCAGATAACTACACCCCTGCAAACCCCCTAAACACCCCTCCACATATTAAACCTGAGTGATATTTTCTATTCG
+           CCTATGCTATCCTACGATCCATTCCTAATAAATTAGGAGGTG
+
+> NC_005129.2 | Elephas_maximus | 12.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 10: T (ref A), pos 21: T (ref C), pos 22: A (ref C), pos 28: T (ref A), pos 29: G (ref A), pos 31: T (ref C), pos 37: A (ref C), pos 40: T (ref C), pos 43: T (ref A), pos 48: T (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 61: A (ref C), pos 64: G (ref A), pos 76: T (ref A), pos 82: T (ref A), pos 88: C (ref A), pos 91: T (ref C), pos 100: T (ref A), pos 101: G (ref A), pos 103: A (ref C), pos 106: A (ref C), pos 109: T (ref C), pos 121: C (ref A)
+  Seq    : AGGAGACCCTGACAACTACATACCAGCTGATCCACTAAATACTCCCCTACATATCAAACCAGAGTGATACTTCCTTTTTG
+           CTTACGCCATTCTACGATCTGTACCAAATAAACTAGGAGGCG
+
+> OP575307.1 | Elephas_maximus_indicus | 12.1
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 10: T (ref A), pos 17: C (ref T), pos 21: T (ref C), pos 22: A (ref C), pos 28: T (ref A), pos 29: G (ref A), pos 31: T (ref C), pos 37: A (ref C), pos 40: T (ref C), pos 43: C (ref A), pos 48: T (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 61: A (ref C), pos 64: G (ref A), pos 76: T (ref A), pos 82: T (ref A), pos 88: C (ref A), pos 100: T (ref A), pos 101: G (ref A), pos 103: A (ref C), pos 106: A (ref C), pos 109: T (ref C), pos 121: C (ref A)
+  Seq    : AGGAGACCCTGACAACCACATACCAGCTGATCCACTAAATACCCCCCTACATATCAAACCAGAGTGATACTTCCTTTTTG
+           CTTACGCCATCCTACGATCTGTACCAAATAAACTAGGAGGCG
+
+> NC_005089.1 | Mus_musculus | 15.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 21: T (ref C), pos 22: A (ref C), pos 28: T (ref A), pos 31: T (ref C), pos 37: A (ref C), pos 43: C (ref A), pos 46: A (ref C), pos 49: C (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 70: T (ref C), pos 88: C (ref A), pos 91: T (ref C), pos 97: C (ref A), pos 109: T (ref C), pos 121: T (ref A)
+  Seq    : AGGAGACCCAGACAACTACATACCAGCTAATCCACTAAACACCCCACCCCATATTAAACCCGAATGATATTTCCTATTTG
+           CATACGCCATTCTACGCTCAATCCCCAATAAACTAGGAGGTG
+
+> NC_012374.1 | Rattus_rattus | 16.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 22: A (ref C), pos 25: T (ref A), pos 28: T (ref A), pos 37: A (ref C), pos 40: T (ref C), pos 43: C (ref A), pos 46: A (ref C), pos 49: A (ref T), pos 52: T (ref C), pos 55: T (ref C), pos 58: G (ref A), pos 61: A (ref C), pos 67: G (ref A), pos 70: T (ref C), pos 82: C (ref A), pos 88: T (ref A), pos 91: T (ref C), pos 97: C (ref A), pos 100: C (ref A), pos 106: T (ref C), pos 113: T (ref C)
+  Seq    : AGGAGACCCAGACAACTACACACCTGCTAACCCACTAAATACCCCACCACATATTAAGCCAGAATGGTATTTCCTATTTG
+           CCTACGCTATTCTACGCTCCATCCCTAACAAATTAGGAGGAG
+
+> NC_012920.1 | Homo_sapiens | 17.0
+  Length : 122 bp
+  SNPs   : pos 1: A (ref C), pos 4: C (ref A), pos 16: T (ref C), pos 19: T (ref C), pos 24: T (ref C), pos 28: C (ref A), pos 34: C (ref A), pos 35: T (ref C), pos 37: A (ref C), pos 43: C (ref A), pos 46: T (ref C), pos 49: C (ref T), pos 58: G (ref A), pos 70: T (ref C), pos 79: C (ref T), pos 82: C (ref A), pos 86: A (ref G), pos 91: T (ref C), pos 94: C (ref A), pos 100: C (ref A), pos 101: G (ref A), pos 106: T (ref C), pos 121: C (ref A)
+  Seq    : AGGCGACCCAGACAATTATACCCTAGCCAACCCCTTAAACACCCCTCCCCACATCAAGCCCGAATGATATTTCCTATTCG
+           CCTACACAATTCTCCGATCCGTCCCTAACAAACTAGGAGGCG
+
+
+RESOLUTION REPORT
+These species have IDENTICAL amplicons (cannot be distinguished):
+- Group 1: Bos_primigenius, Bos_taurus
+
+These species have UNIQUE amplicons (can be perfectly identified):
+- Antilope_cervicapra
+- Axis_axis
+- Bos_gaurus
+- Bos_indicus
+- Boselaphus_tragocamelus
+- Bubalus_bubalis
+- Canis_lupus_familiaris
+- Capra_hircus
+- Elephas_maximus
+- Elephas_maximus_indicus
+- Equus_caballus
+- Homo_sapiens
+- Mus_musculus
+- Ovis_aries
+- Rattus_rattus
+- Rusa_unicolor
+- Rusa_unicolor_swinhoei
+- Sus_scrofa

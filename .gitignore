@@ -1,0 +1,72 @@
+# ──────────────────────────────────────────────────────────
+#  Universal Mitochondrial Primer Design Pipeline
+#  .gitignore — files that should NOT be committed
+# ──────────────────────────────────────────────────────────
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ──────────────────────────────────────────────────────────
+# Pipeline output directories
+# These can be gigabytes and are reproducible from the source
+# sequences — do not commit them.
+# ──────────────────────────────────────────────────────────
+primer_output/
+primer_output_*/
+my_run/
+# example_run*/  <-- Commented out so it pushes to GitHub
+
+# ──────────────────────────────────────────────────────────
+# Source sequence files
+# GenBank / FASTA files are too large for GitHub and must be
+# downloaded from NCBI by the user (see README.md).
+# ──────────────────────────────────────────────────────────
+# Source Files/  <-- Commented out so it pushes to GitHub
+source_files/
+
+# ──────────────────────────────────────────────────────────
+# Generated reports (reproducible by re-running the pipeline)
+# ──────────────────────────────────────────────────────────
+validation_report.txt
+
+# Large intermediate / log files
+*.log
+*.bak
+
+# Jupyter notebooks (not part of this project)
+*.ipynb
+.ipynb_checkpoints/
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
